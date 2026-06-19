@@ -1,0 +1,117 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px;
+    padding: 0;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 2em;
+    margin: 0;
+    font-weight: bold;
+}
+
+.header p {
+    font-size: 1.1em;
+    margin: 5px 0 0 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0;
+    padding: 0 10px;
+}
+
+.student-form {
+    margin-bottom: 40px;
+}
+
+.form-group {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.form-group label {
+    margin-right: 5px;
+    font-size: 1em;
+}
+
+.form-group input {
+    font-family: inherit;
+    font-size: 1em;
+    padding: 2px 4px;
+    border: 1px solid #7a7a7a;
+    outline: none;
+    width: 200px;
+}
+
+/* Specific input adjustments to mimic screenshot width styling */
+#student-name {
+    width: 170px;
+}
+
+#student-mobile {
+    width: 180px;
+}
+
+#student-address {
+    width: 190px;
+}
+
+.form-actions {
+    margin-top: 10px;
+}
+
+button {
+    font-family: inherit;
+    font-size: 0.9em;
+    padding: 2px 8px;
+    background-color: #f0f0f0;
+    border: 1px solid #767676;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e5e5e5;
+    border-color: #4f4f4f;
+}
+
+button:active {
+    background-color: #d8d8d8;
+}
+
+.list-section h2 {
+    font-size: 1.8em;
+    margin: 0 0 15px 0;
+    font-weight: bold;
+}
+
+#students-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.student-item {
+    margin-bottom: 12px;
+    font-size: 1.1em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.student-info {
+    margin-right: 5px;
+}
+
+.student-item button {
+    margin-left: 2px;
+}
